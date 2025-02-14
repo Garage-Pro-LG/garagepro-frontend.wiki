@@ -1,7 +1,9 @@
-Welcome to the garagepro-frontend wiki repositori!
+Welcome to the garagepro-frontend repositori!
 
-* #### Project Purpose
-Briefly describe the frontend project’s goal, user interfaces, and its connection with the backend.
+This wiki provides all the documentation needed to understand, use, and contribute to the frontend part of the project.
 
-* #### Current Status
+### Project Purpose
+_Briefly describe the frontend project’s goal, user interfaces, and its connection with the backend._
+
+### Current Status
 🌱 In development.
